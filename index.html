@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seblak Jeletot Bu Entin – Kedai Seblak Bandung</title>
+<meta name="description" content="Kedai seblak pedas gurih. Racik sendiri level pedas dan topping, pesan lewat WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#atas">Seblak Bu Entin</a>
+  <nav><a href="#racik">Racik</a><a href="#menu">Menu</a><a href="#lokasi">Lokasi</a></nav>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Seblak<br><span>pedasnya<br>nagih.</span></h1>
+      <p>Kerupuk kenyal, kuah kencur gurih, cabai giling segar. Atur sendiri level pedasnya dari 0 sampai ampun.</p>
+      <a class="btn" href="#racik">Racik seblakmu</a>
+    </div>
+    <div class="kerupuk" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section id="racik" class="builder">
+    <div class="wrap grid">
+      <div>
+        <h2>Racik seblakmu</h2>
+        <label class="field">
+          <span class="lbl">Level pedas: <b id="levelName">Pedas</b></span>
+          <input type="range" id="level" min="0" max="5" value="2" aria-describedby="flames">
+        </label>
+        <div class="flames" id="flames" aria-live="polite"></div>
+
+        <fieldset class="field">
+          <legend class="lbl">Topping tambahan</legend>
+          <div class="chips" id="toppings"></div>
+        </fieldset>
+
+        <label class="field">
+          <span class="lbl">Jumlah porsi</span>
+          <div class="qty">
+            <button type="button" id="minus" aria-label="Kurangi porsi">−</button>
+            <output id="qty">1</output>
+            <button type="button" id="plus" aria-label="Tambah porsi">+</button>
+          </div>
+        </label>
+      </div>
+
+      <aside class="ticket" aria-live="polite">
+        <h3>Pesananmu</h3>
+        <ul id="summary"></ul>
+        <div class="total"><span>Total</span><strong id="total">Rp0</strong></div>
+        <a class="btn wa" id="order" href="#" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+        <small>Pesanan dibuat otomatis di chat. Kami konfirmasi dalam beberapa menit.</small>
+      </aside>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <div class="wrap">
+      <h2>Paket favorit</h2>
+      <p class="lead">Malas memilih? Klik paket, racikannya langsung terisi di atas.</p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section id="lokasi" class="loc">
+    <div class="wrap grid">
+      <div>
+        <h2>Datang ke kedai</h2>
+        <p>Jl. Silebu kragilan kab. serang <br>Sebelah toko oleh-oleh, parkir motor luas.</p>
+      </div>
+      <table id="hours"></table>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Seblak Bu Entin. Pedas itu pilihan, nagih itu pasti.</footer>
+<script src="script.js"></script>
+</body>
+</html>
